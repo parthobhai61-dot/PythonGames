@@ -1,6 +1,4 @@
-"""
-Settings - গেমের global settings (sound, difficulty ইত্যাদি) হ্যান্ডেল করে
-"""
+
 
 
 class Settings:
