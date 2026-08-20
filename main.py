@@ -1,6 +1,6 @@
 """
 Game Hub - Main Entry Point
-বড় প্রজেক্ট: Menu -> Settings/Start -> Start -> Game Selection -> Bubble Shooter / Snake
+ Menu -> Settings/Start -> Start -> Game Selection -> Bubble Shooter / Snake
 """
 import pygame
 import sys
